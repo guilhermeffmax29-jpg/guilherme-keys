@@ -1,6 +1,5 @@
-
 7NEON2026X=desativado
-9M4K7T2W8=ativo
-3B6N9V5X1=ativo
-8T2P5K9M4=ativo
-6X3Q7B2N9=ativo
+9M4K7T2W8=desativado
+3B6N9V5X1=desativado
+8T2P5K9M4=desativado
+6X3Q7B2N9=desativado
