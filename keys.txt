@@ -1,1 +1,1 @@
-teste=ativo
+GUI-HRUKNU63-G=ativo
